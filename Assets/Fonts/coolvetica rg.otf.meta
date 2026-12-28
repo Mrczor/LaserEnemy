@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: be71c8dd80d7c5f4ba6c86a534c4862c
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Coolvetica
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 735cf42cb4884b5448e841fafb8ba6c5, type: 3}
+  - {fileID: 12800000, guid: 8c3ef979303974048ba0a0df40839d10, type: 3}
+  - {fileID: 12800000, guid: fabfae41b1f0cb3498c1623a741fdac3, type: 3}
+  - {fileID: 12800000, guid: 71f6451c31eb6eb4389602f613020848, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

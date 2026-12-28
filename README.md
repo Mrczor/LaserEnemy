@@ -1,6 +1,12 @@
 # Laser Enemy
 
+![Laser Enemy](Screenshots/1-lasers.webp)
+
 **[Play in your browser / Jouer dans le navigateur (itch.io)](https://mrczor.itch.io/laser-enemy)**
+
+| | | |
+|---|---|---|
+| ![Spikes and floor laser](Screenshots/2-spikes.webp) | ![Enemies firing arrows](Screenshots/3-arrows.webp) | ![Credits](Screenshots/4-credits.webp) |
 
 [English](#english) | [Français](#français)
 
